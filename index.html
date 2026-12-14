@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quà Noel cho em</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="nhac" src="music/noel.mp3" loop></audio>
+
+  <main id="man1">
+    <h1>Có người gửi quà cho em nè</h1>
+    <button id="hop" aria-label="Mở hộp quà"><span class="no"></span><span class="nap"></span><span class="than"></span></button>
+    <p>Chạm vào hộp để mở</p>
+  </main>
+
+  <main id="man2" hidden>
+    <h1>Giáng sinh vui vẻ, em yêu</h1>
+    <p id="goiY">Chạm vào 3 quả châu trên cây</p>
+    <div class="cay">
+      <div class="tan t1"></div><div class="tan t2"></div><div class="tan t3"></div>
+      <div class="goc"></div>
+      <button id="sao" disabled aria-label="Mở lá thư">★</button>
+      <button class="chau c1" aria-label="Kỷ niệm 1"></button>
+      <button class="chau c2" aria-label="Kỷ niệm 2"></button>
+      <button class="chau c3" aria-label="Kỷ niệm 3"></button>
+    </div>
+  </main>
+
+  <main id="man3" hidden>
+    <div class="giay">
+      <p id="thu"></p>
+    </div>
+    <h2>Noel này đi chơi với anh không?</h2>
+    <div><button class="nut" id="co">Có</button> <button class="nut phu" id="khong">Không</button></div>
+  </main>
+
+  <dialog id="khung">
+    <img id="anh" alt="Kỷ niệm của hai đứa">
+    <div id="choAnh">Ảnh sẽ ở đây</div>
+    <p id="loi"></p>
+    <form method="dialog"><button class="nut">Đóng</button></form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
